@@ -1,6 +1,7 @@
 # Burguês Burguer — Site de hamburgueria
 
 Site de hamburgueria com página inicial e cardápio, desenvolvido com HTML, CSS e JavaScript.
+Projeto feito com 6 integrantes.
 
 ## O que é
 
